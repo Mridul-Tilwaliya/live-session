@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Session</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.7.0/video-js.min.css" integrity="sha512-+KJrWmCJXh5gNqC1T5z+qouV3TIVVo2nT2h+g2H3NQCVCCFq9N2nqN4Xz4zC0OQ6b9VYwqCz1u3kPcn1kUo5tA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Live Session</h1>
+            <p class="subtitle">Start a session and share the link. Students open the same video screen.</p>
+        </header>
+
+        <div id="admin-controls" class="card">
+            <button id="startBtn" class="primary">START SESSION</button>
+            <div id="sessionInfo" class="hidden">
+                <p>
+                    <strong>Session ID:</strong>
+                    <span id="sessionId"></span>
+                </p>
+                <p>
+                    <strong>Share Link:</strong>
+                    <a id="sessionLink" href="#" target="_blank"></a>
+                    <button id="copyBtn" class="secondary">Copy</button>
+                </p>
+            </div>
+        </div>
+
+        <div id="playerCard" class="card hidden">
+            <div class="player-header">
+                <div>
+                    <span class="badge" id="roleBadge">Role</span>
+                    <span class="muted" id="sessionLabel"></span>
+                </div>
+                <div class="right-actions">
+                    <button id="openInNew" class="secondary small">Open student view</button>
+                </div>
+            </div>
+            <video id="videoPlayer" class="video-js vjs-default-skin" controls preload="auto" width="960" height="540" data-setup='{}'>
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4" />
+            </video>
+            <div class="muted" style="margin-top:8px">Controls: Play, Pause, Volume, Fullscreen, settings via player UI</div>
+        </div>
+
+        <footer>
+            <span class="muted">Built for the live-session assignment · </span>
+            <a href="https://github.com/Mridul-Tilwaliya/live-session" target="_blank" rel="noopener">GitHub Repo</a>
+        </footer>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/video.js/8.7.0/video.min.js" integrity="sha512-2pDkDWX0cJMb4Jv1WXiGZ277I/6rW8rD1ZrUPwfQdDn2Jjo8m4mKk2bktouh5vMfP0qMN0s4Jk6m0DMp6w2QKQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="app.js"></script>
+</body>
+<!--
+Note: This UI uses HTML5 Video via video.js for robust controls and a nicer UI.
+-->
+</html>
+
+

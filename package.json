@@ -1,0 +1,18 @@
+{
+  "name": "live-session",
+  "version": "1.0.0",
+  "description": "Live session demo with SQLite, Express, and HTML5 video player",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.6.0",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7"
+  }
+}
+
+

@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+live-session.db
+live-session.db-shm
+live-session.db-wal
+*.log
+/dist/
+/build/
+/coverage/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+package-lock.json
